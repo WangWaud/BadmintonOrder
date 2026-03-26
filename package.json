@@ -1,0 +1,37 @@
+{
+  "name": "badminton-order",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Semi-automated badminton court reservation assistant for HZAU",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "login": "tsx src/cli.ts login",
+    "reserve": "tsx src/cli.ts reserve",
+    "watch": "tsx src/cli.ts watch",
+    "schedule": "tsx src/cli.ts schedule",
+    "ui": "tsx src/cli.ts ui",
+    "doctor": "tsx src/cli.ts doctor",
+    "test": "npm run test:unit && npm run test:e2e",
+    "test:unit": "node --import tsx --test tests/**/*.test.ts",
+    "test:e2e": "playwright test",
+    "playwright:install": "playwright install chromium"
+  },
+  "dependencies": {
+    "commander": "^14.0.2",
+    "node-cron": "^4.2.1",
+    "nodemailer": "^8.0.3",
+    "playwright": "^1.56.1",
+    "zod": "^4.1.12"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.6.2",
+    "@types/nodemailer": "^7.0.11",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
+}

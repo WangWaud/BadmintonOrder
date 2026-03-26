@@ -1,0 +1,32 @@
+{
+  "baseUrl": "https://zhcg.hzau.edu.cn/index.html#/home",
+  "reserveUrl": "https://zhcg.hzau.edu.cn/index.html#/reserveList?uuid=492f6b87ffda42879b152d31e9581c78",
+  "venuePath": ["东体育馆", "羽毛球馆"],
+  "userType": "inside",
+  "bookingWindow": {
+    "opensAt": "16:00:00",
+    "daysAhead": 1
+  },
+  "targetCount": 1,
+  "schedules": [
+    { "name": "daily-open", "at": "06:59:50", "timezone": "Asia/Shanghai" }
+  ],
+  "targets": [
+    {
+      "date": "2026-03-21",
+      "startTime": "12:00",
+      "endTime": "13:00",
+      "courtPreferences": [
+        "17号"
+      ],
+      "maxPollSeconds": 30,
+      "pollIntervalMs": 300
+    }
+  ],
+  "handoff": {
+    "stopAt": "payment",
+    "bringBrowserToFront": true,
+    "desktopNotification": true,
+    "sound": true
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "baseUrl": "https://zhcg.hzau.edu.cn/index.html#/home",
+  "reserveUrl": "https://zhcg.hzau.edu.cn/index.html#/reserveList?uuid=492f6b87ffda42879b152d31e9581c78",
+  "venuePath": ["东体育馆", "羽毛球馆"],
+  "userType": "inside",
+  "bookingWindow": {
+    "opensAt": "16:00:00",
+    "daysAhead": 1
+  },
+  "targetCount": 2,
+  "schedules": [
+    { "name": "daily-open", "at": "06:59:50", "timezone": "Asia/Shanghai" }
+  ],
+  "targets": [
+    {
+      "date": "2026-03-24",
+      "startTime": "14:00",
+      "endTime": "15:00",
+      "courtPreferences": ["10号"],
+      "maxPollSeconds": 300,
+      "pollIntervalMs": 300
+    },
+    {
+      "date": "2026-03-24",
+      "startTime": "14:00",
+      "endTime": "15:00",
+      "courtPreferences": ["11号"],
+      "maxPollSeconds": 300,
+      "pollIntervalMs": 300
+    },
+    {
+      "date": "2026-03-24",
+      "startTime": "14:00",
+      "endTime": "15:00",
+      "courtPreferences": ["12号"],
+      "maxPollSeconds": 300,
+      "pollIntervalMs": 300
+    },
+    {
+      "date": "2026-03-24",
+      "startTime": "14:00",
+      "endTime": "15:00",
+      "courtPreferences": ["13号"],
+      "maxPollSeconds": 300,
+      "pollIntervalMs": 300
+    },
+    {
+      "date": "2026-03-24",
+      "startTime": "14:00",
+      "endTime": "15:00",
+      "courtPreferences": ["14号"],
+      "maxPollSeconds": 300,
+      "pollIntervalMs": 300
+    },
+    {
+      "date": "2026-03-24",
+      "startTime": "15:00",
+      "endTime": "16:00",
+      "courtPreferences": ["10号"],
+      "maxPollSeconds": 300,
+      "pollIntervalMs": 300
+    },
+    {
+      "date": "2026-03-24",
+      "startTime": "15:00",
+      "endTime": "16:00",
+      "courtPreferences": ["11号"],
+      "maxPollSeconds": 300,
+      "pollIntervalMs": 300
+    },
+    {
+      "date": "2026-03-24",
+      "startTime": "15:00",
+      "endTime": "16:00",
+      "courtPreferences": ["12号"],
+      "maxPollSeconds": 300,
+      "pollIntervalMs": 300
+    },
+    {
+      "date": "2026-03-24",
+      "startTime": "15:00",
+      "endTime": "16:00",
+      "courtPreferences": ["13号"],
+      "maxPollSeconds": 300,
+      "pollIntervalMs": 300
+    },
+    {
+      "date": "2026-03-24",
+      "startTime": "15:00",
+      "endTime": "16:00",
+      "courtPreferences": ["14号"],
+      "maxPollSeconds": 300,
+      "pollIntervalMs": 300
+    }
+  ],
+  "handoff": {
+    "stopAt": "payment",
+    "bringBrowserToFront": true,
+    "desktopNotification": true,
+    "sound": true,
+    "email": {
+      "enabled": true,
+      "recipient": "752560818@qq.com"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "baseUrl": "https://zhcg.hzau.edu.cn/index.html#/home",
+  "reserveUrl": "https://zhcg.hzau.edu.cn/index.html#/reserveList?uuid=6c34a7fb0d9047b3a41a59b6400435b2",
+  "venuePath": ["东体育馆", "乒乓球馆"],
+  "userType": "inside",
+  "bookingWindow": {
+    "opensAt": "16:00:00",
+    "daysAhead": 1
+  },
+  "targetCount": 1,
+  "schedules": [
+    { "name": "daily-open", "at": "06:59:50", "timezone": "Asia/Shanghai" }
+  ],
+  "targets": [
+    {
+      "date": "2026-03-21",
+      "startTime": "20:00",
+      "endTime": "21:00",
+      "courtPreferences": [
+        "乒乓球03"
+      ],
+      "maxPollSeconds": 30,
+      "pollIntervalMs": 300
+    },
+    {
+      "date": "2026-03-21",
+      "startTime": "21:00",
+      "endTime": "22:00",
+      "courtPreferences": [
+        "乒乓球04"
+      ],
+      "maxPollSeconds": 30,
+      "pollIntervalMs": 300
+    }
+  ],
+  "handoff": {
+    "stopAt": "payment",
+    "bringBrowserToFront": true,
+    "desktopNotification": true,
+    "sound": true
+  }
+}
